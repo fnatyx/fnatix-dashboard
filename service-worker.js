@@ -1,4 +1,4 @@
-/* FNATIX ID: service worker. Network-first, cache fnatix-fincro-v14. */
+/* FNATIX ID: service worker. Network-first, cache fnatix-fincro-v15. */
 const CACHE = "fnatix-fincro-v14";
 const ASSETS = [
   "./", "index.html", "pesanan.html", "customers.html", "laporan.html",
